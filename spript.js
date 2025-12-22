@@ -1,7 +1,8 @@
 // Cotação de moedas do dia
-const USD = 4.87
-const EUR = 5.32
-const GBP = 6.08
+const USD = 5.59
+const EUR = 6.57
+const GBP = 7.52
+const JPY = 0.036
 
 // Obtém os elementos do formulário
 const form = document.querySelector("form")
@@ -32,6 +33,9 @@ form.onsubmit = (event) => {
             break
         case "GBP":
             convertCurrency(amount.value, GBP, "£")
+            break
+        case "JPY":
+            convertCurrency(amount.value, JPY, "¥")
             break
     }
 }
