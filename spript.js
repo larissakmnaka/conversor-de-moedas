@@ -5,7 +5,7 @@ const GBP = 6.08
 
 // Obtém os elementos do formulário
 const form = document.querySelector("form")
-const amount = document.getElementById("ammout")
+const amount = document.getElementById("amount")
 const currency = document.getElementById("currency")
 const footer = document.querySelector("main footer")
 const description = document.getElementById("description")
