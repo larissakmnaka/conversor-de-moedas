@@ -159,3 +159,24 @@ footer h1 {
   line-height: 3rem;
   word-break: break-all;
 }
+
+span {
+    text-align: center;
+    font-size: 14px;
+    padding: 10px;
+    color: #f1f2f6;
+
+    a {
+      color: #f1f2f6;
+    }
+
+    a:hover {
+      color: #4a5dcd;
+    }
+}
+
+@media (max-width: 512px) {
+  main {
+    width: 90%;
+  }
+}
